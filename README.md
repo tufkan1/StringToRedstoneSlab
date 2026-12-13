@@ -7,7 +7,7 @@
 
 <p align="center">
 <a href="https://modrinth.com/resourcepack/string-to-redstone-slab"><img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/string-to-redstone-slab?logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C"></a>
-<a href="https://www.curseforge.com/minecraft/texture-packs/string-to-redstone-slab"><img alt="CurseForge" src="https://img.shields.io/badge/CurseForge-Available-F16436?logo=curseforge&logoColor=white"></a>
+<a href="https://www.curseforge.com/minecraft/texture-packs/string-to-redstone-slab"><img alt="CurseForge Downloads" src="https://img.shields.io/curseforge/dt/1718432?logo=curseforge&logoColor=white&label=CurseForge&color=F16436"></a>
 <a href="https://modrinth.com/resourcepack/string-to-redstone-slab"><img alt="Supported Minecraft Versions" src="https://img.shields.io/badge/Available%20for-1.21%20%E2%80%93%2026.4-00AF5C"></a>
 <a href="https://github.com/tufkan1/StringToRedstoneSlab/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-6e5494?logo=github&logoColor=white"></a>
 </p>
