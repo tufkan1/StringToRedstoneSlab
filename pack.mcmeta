@@ -1,6 +1,6 @@
 {
   "pack": {
-    "pack_format": 84,
+    "pack_format": 104,
     "supported_formats": [34, 255],
     "min_format": 34,
     "max_format": 255,
